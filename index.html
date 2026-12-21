@@ -1,0 +1,568 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<!-- This site is hosted on Netlify. Anyone can build and deploy a site
+     like this one for free: https://netlify.new/?utm_campaign=loops&utm_source=ai-legible&utm_medium=owned&utm_content=comment&utm_id=b1973f6e-4b9b-44f6-a96e-5fa65bbf44e9
+     Netlify hosting facts for this site: static/SSR served via Netlify Edge. -->
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aqaba Drive — Car Rental in Aqaba, Jordan</title>
+<meta name="description" content="Rent a car in Aqaba from 25 JOD a day. Airport delivery in ten minutes, full insurance, unlimited kilometres on longer rentals. Book on WhatsApp.">
+<meta property="og:title" content="Aqaba Drive — Car Rental in Aqaba">
+<meta property="og:description" content="From 25 JOD a day. Airport pickup, full insurance, no hidden fees. Book on WhatsApp in one minute.">
+<meta property="og:image" content="img/hero.jpg">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230f1a24'/%3E%3Ctext x='16' y='23' font-size='15' text-anchor='middle' fill='%23f0a13c' font-family='Helvetica' font-weight='bold'%3EA%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#0f1a24; --ink-2:#1d2c39; --sand:#faf6ef; --paper:#ffffff;
+  --line:#e5ded2; --soft:#6c7a86; --accent:#e08a2e; --accent-d:#c4741d;
+  --green:#2f7d5d; --shadow:0 24px 60px rgba(15,26,36,.12);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--sand);color:var(--ink);font-family:Inter,system-ui,sans-serif;font-weight:400;-webkit-font-smoothing:antialiased;line-height:1.6}
+h1,h2,h3,h4,.g{font-family:Sora,system-ui,sans-serif;font-weight:600;letter-spacing:-.025em;line-height:1.1}
+a{color:inherit;text-decoration:none}
+img{display:block;max-width:100%}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+
+/* top bar */
+.topbar{background:var(--ink);color:#cfd8e0;font-size:12.5px;letter-spacing:.06em}
+.topbar .wrap{display:flex;justify-content:space-between;gap:14px;padding:9px 0;flex-wrap:wrap}
+.topbar b{color:#fff;font-weight:500}
+.topbar .pill{display:inline-flex;align-items:center;gap:7px}
+.topbar .dot{width:6px;height:6px;border-radius:50%;background:#5fc48a;box-shadow:0 0 0 3px rgba(95,196,138,.18)}
+
+/* nav */
+header.nav{position:sticky;top:0;z-index:60;background:rgba(250,246,239,.92);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+header.nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:14px 0}
+.brand{display:flex;align-items:center;gap:11px}
+.brand .mark{width:40px;height:40px;border-radius:11px;background:var(--ink);color:var(--accent);display:grid;place-items:center;font-family:Sora,sans-serif;font-weight:700;font-size:16px;letter-spacing:-.03em}
+.brand b{font-family:Sora,sans-serif;font-size:17px;letter-spacing:-.02em;display:block}
+.brand small{display:block;font-size:10.5px;letter-spacing:.22em;text-transform:uppercase;color:var(--soft);margin-top:1px}
+nav.links{display:flex;gap:28px;font-size:14px;color:var(--ink-2)}
+nav.links a{position:relative;padding:4px 0}
+nav.links a:hover{color:var(--accent-d)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:13px 22px;border-radius:10px;font-family:Sora,sans-serif;font-size:14px;font-weight:500;border:1px solid transparent;cursor:pointer;transition:.2s}
+.btn-solid{background:var(--ink);color:#fff}
+.btn-solid:hover{background:#1b2b38;transform:translateY(-1px)}
+.btn-accent{background:var(--accent);color:#1a1206}
+.btn-accent:hover{background:#f09b3d;transform:translateY(-1px)}
+.btn-ghost{border-color:#cfc6b7;color:var(--ink)}
+.btn-ghost:hover{border-color:var(--ink);background:rgba(15,26,36,.03)}
+
+/* hero */
+.hero{position:relative;padding:56px 0 0}
+.hero .grid{display:grid;grid-template-columns:1.02fr .98fr;gap:52px;align-items:center}
+.kick{display:inline-flex;align-items:center;gap:9px;font-family:Sora,sans-serif;font-size:11.5px;letter-spacing:.18em;text-transform:uppercase;color:var(--accent-d);margin-bottom:20px}
+.kick .bar{width:26px;height:2px;background:var(--accent)}
+.hero h1{font-size:clamp(38px,5.4vw,66px)}
+.hero h1 em{font-style:normal;color:var(--accent-d)}
+.hero p.lead{margin:22px 0 28px;font-size:16.5px;line-height:1.75;color:var(--soft);max-width:44ch}
+.chips{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:30px}
+.chip{display:inline-flex;align-items:center;gap:7px;font-size:12.5px;padding:7px 13px;border:1px solid var(--line);border-radius:999px;background:var(--paper);color:var(--ink-2)}
+.chip svg{width:14px;height:14px;stroke:var(--green);fill:none;stroke-width:2}
+.hero .cta{display:flex;gap:12px;flex-wrap:wrap}
+.hero .shot{position:relative;border-radius:18px;overflow:hidden;box-shadow:var(--shadow);aspect-ratio:4/3.05}
+.hero .shot img{width:100%;height:100%;object-fit:cover;object-position:center 58%}
+.price-badge{position:absolute;left:18px;bottom:18px;background:var(--paper);border-radius:13px;padding:14px 18px;box-shadow:0 14px 34px rgba(0,0,0,.18)}
+.price-badge span{display:block;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--soft)}
+.price-badge b{font-family:Sora,sans-serif;font-size:26px;letter-spacing:-.03em}
+.price-badge b small{font-family:Inter,sans-serif;font-size:12px;font-weight:400;color:var(--soft);letter-spacing:0}
+
+/* booking bar */
+.bookbar{position:relative;margin:44px auto 0;background:var(--paper);border:1px solid var(--line);border-radius:16px;box-shadow:0 18px 44px rgba(15,26,36,.09);padding:20px}
+.bookbar form{display:grid;grid-template-columns:1fr 1fr 1fr auto;gap:14px;align-items:end}
+.field{display:flex;flex-direction:column;gap:6px}
+.field label{font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--soft);font-family:Sora,sans-serif}
+.field input,.field select,.field textarea{font-family:Inter,sans-serif;font-size:14px;color:var(--ink);background:var(--sand);border:1px solid var(--line);border-radius:9px;padding:11px 12px;width:100%;appearance:none}
+.field input:focus,.field select:focus,.field textarea:focus{outline:2px solid rgba(224,138,46,.35);border-color:var(--accent)}
+.bookbar .btn{height:44px}
+
+/* facts */
+.facts{margin-top:34px;border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:rgba(255,255,255,.55)}
+.facts .wrap{display:grid;grid-template-columns:repeat(4,1fr)}
+.fact{padding:24px 22px;border-right:1px solid var(--line)}
+.fact:last-child{border-right:0}
+.fact b{display:block;font-family:Sora,sans-serif;font-size:19px;margin-bottom:3px;letter-spacing:-.02em}
+.fact span{font-size:13px;color:var(--soft)}
+
+section{padding:84px 0}
+.head{display:flex;justify-content:space-between;align-items:flex-end;gap:28px;margin-bottom:38px;flex-wrap:wrap}
+h2{font-size:clamp(28px,3.9vw,44px)}
+h2 em{font-style:normal;color:var(--accent-d)}
+.head p{max-width:38ch;font-size:14.5px;line-height:1.8;color:var(--soft)}
+.eyebrow{font-family:Sora,sans-serif;font-size:11.5px;letter-spacing:.18em;text-transform:uppercase;color:var(--accent-d);margin-bottom:12px}
+
+/* fleet */
+.fleet{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.car{background:var(--paper);border:1px solid var(--line);border-radius:14px;overflow:hidden;display:flex;flex-direction:column;transition:.28s}
+.car:hover{transform:translateY(-4px);box-shadow:0 22px 50px rgba(15,26,36,.12);border-color:#d8cfc0}
+.car .photo{aspect-ratio:3/2;overflow:hidden;background:#eee}
+.car .photo img{width:100%;height:100%;object-fit:cover;transition:.5s}
+.car:hover .photo img{transform:scale(1.03)}
+.car .body{padding:20px 20px 22px;display:flex;flex-direction:column;gap:12px;flex:1}
+.car h3{font-size:19px}
+.car .cls{font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--soft);margin-top:3px}
+.specs{display:flex;gap:8px;flex-wrap:wrap;font-size:12px;color:var(--ink-2)}
+.specs span{background:var(--sand);border:1px solid var(--line);border-radius:6px;padding:4px 8px}
+.car .price{display:flex;align-items:flex-end;justify-content:space-between;margin-top:auto;padding-top:8px;border-top:1px solid var(--line)}
+.car .price b{font-family:Sora,sans-serif;font-size:23px;letter-spacing:-.03em}
+.car .price b small{font-family:Inter,sans-serif;font-size:12px;font-weight:400;color:var(--soft)}
+.car .price em{font-style:normal;font-size:12px;color:var(--soft);display:block;text-align:right}
+.car .btn{padding:11px 16px;font-size:13px;border-radius:9px}
+
+/* included */
+.split{display:grid;grid-template-columns:1.1fr .9fr;gap:44px;align-items:start}
+.incl{display:grid;grid-template-columns:1fr 1fr;gap:14px 26px;margin-top:6px}
+.incl div{display:flex;gap:10px;font-size:14.5px;color:var(--ink-2);padding:10px 0;border-bottom:1px solid var(--line)}
+.incl div::before{content:"";flex:0 0 18px;height:18px;border-radius:50%;background:rgba(47,125,93,.12);background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%232f7d5d' stroke-width='3'%3E%3Cpath d='M20 6 9 17l-5-5'/%3E%3C/svg%3E");background-size:12px;background-position:center;background-repeat:no-repeat;margin-top:2px}
+.incl div.no::before{background:rgba(180,70,50,.1);background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23b44632' stroke-width='3'%3E%3Cpath d='M18 6 6 18M6 6l12 12'/%3E%3C/svg%3E");background-size:12px;background-position:center;background-repeat:no-repeat}
+.note{background:var(--ink);color:#dbe3ea;border-radius:14px;padding:28px}
+.note h3{color:#fff;font-size:18px;margin-bottom:14px}
+.note ul{list-style:none;display:flex;flex-direction:column;gap:11px}
+.note li{font-size:14px;line-height:1.6;display:flex;gap:10px;color:#c3cdd6}
+.note li b{color:#fff;font-weight:500}
+.note .tick{color:var(--accent);flex:0 0 auto}
+
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.step{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:26px}
+.step .num{font-family:Sora,sans-serif;font-size:12px;letter-spacing:.16em;color:var(--accent-d);margin-bottom:14px}
+.step h3{font-size:18px;margin-bottom:8px}
+.step p{font-size:14px;color:var(--soft);line-height:1.7}
+
+/* gallery */
+.gal{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.gal img{aspect-ratio:1/1;object-fit:cover;border-radius:12px;width:100%;height:auto}
+
+/* reviews */
+.rev-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.rev{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:24px}
+.stars{color:var(--accent);letter-spacing:3px;font-size:13px;margin-bottom:12px}
+.rev p{font-size:14.5px;line-height:1.75;color:var(--ink-2)}
+.rev span{display:block;margin-top:14px;font-size:12.5px;color:var(--soft)}
+
+/* visit */
+.visit .grid{display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:start}
+.hours{list-style:none;margin-top:10px}
+.hours li{display:flex;justify-content:space-between;gap:16px;padding:12px 0;border-bottom:1px solid var(--line);font-size:14.5px}
+.hours li b{font-weight:500}
+.hours li span{color:var(--soft)}
+.hours li.hl b,.hours li.hl span{color:var(--accent-d)}
+.zone{list-style:none;margin-top:8px}
+.zone li{display:flex;justify-content:space-between;padding:9px 0;font-size:14px;border-bottom:1px dashed var(--line);color:var(--ink-2)}
+.zone li span{color:var(--soft)}
+.contact-card{background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:28px;box-shadow:0 16px 40px rgba(15,26,36,.07)}
+.contact-card p{font-size:14px;color:var(--soft);margin-bottom:16px}
+.contact-card p b{color:var(--ink);font-weight:500;display:block;font-family:Sora,sans-serif;font-size:13px;letter-spacing:.1em;text-transform:uppercase;margin-bottom:2px}
+
+/* form */
+.book-form{background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:30px;box-shadow:0 16px 40px rgba(15,26,36,.07)}
+.book-form .row{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.book-form .field{margin-bottom:16px}
+.book-form .full{grid-column:1/-1}
+.book-form textarea{min-height:86px;resize:vertical}
+.hint{font-size:12.5px;color:var(--soft);margin-top:12px}
+.done{display:none;margin-top:14px;background:rgba(47,125,93,.1);border:1px solid rgba(47,125,93,.3);color:#1f5a42;border-radius:9px;padding:12px 14px;font-size:13.5px}
+
+footer{background:var(--ink);color:#9fb0bd;padding:40px 0;font-size:13px}
+footer .wrap{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap;align-items:center}
+footer a{color:#dbe3ea}
+footer .brand b{color:#fff}
+footer .brand small{color:#7f909d}
+
+.mobile-cta{display:none}
+
+.js .reveal{opacity:0;transform:translateY(18px);transition:.8s cubic-bezier(.2,.7,.2,1)}
+.js .reveal.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){.js .reveal{opacity:1;transform:none;transition:none}}
+
+@media(max-width:980px){
+  .hero .grid,.split,.visit .grid{grid-template-columns:1fr;gap:30px}
+  .fleet,.steps,.rev-grid{grid-template-columns:1fr 1fr}
+  .gal{grid-template-columns:1fr 1fr}
+  .facts .wrap{grid-template-columns:1fr 1fr}
+  .fact:nth-child(2){border-right:0}
+  .fact:nth-child(1),.fact:nth-child(2){border-bottom:1px solid var(--line)}
+  .bookbar form{grid-template-columns:1fr 1fr}
+  nav.links{display:none}
+  section{padding:60px 0}
+}
+@media(max-width:640px){
+  .fleet,.steps,.rev-grid,.incl,.book-form .row{grid-template-columns:1fr}
+  .hero{padding-top:34px}
+  .hero .shot{aspect-ratio:4/3.2}
+  .bookbar{padding:16px}
+  .bookbar form{grid-template-columns:1fr}
+  .bookbar .btn{width:100%}
+  .topbar .wrap{justify-content:center;font-size:11.5px}
+  .topbar .hide-s{display:none}
+  header.nav .btn span{display:none}
+  body{padding-bottom:64px}
+  .mobile-cta{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:70;background:var(--paper);border-top:1px solid var(--line);padding:10px 14px;gap:10px;box-shadow:0 -8px 24px rgba(15,26,36,.08)}
+  .mobile-cta .btn{flex:1;padding:12px}
+  .mobile-cta .btn-ghost{flex:0 0 auto}
+}
+</style>
+</head>
+<body id="top">
+<script>document.documentElement.className="js";</script>
+
+<div class="topbar">
+  <div class="wrap">
+    <span class="pill"><span class="dot"></span><b>Open now</b><span class="hide-s"> &middot; Airport delivery in 10 minutes</span></span>
+    <span class="hide-s">Al-Nahda St, Aqaba &middot; <b>+962 79 000 0000</b></span>
+  </div>
+</div>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="#top">
+      <span class="mark">AD</span>
+      <span><b>Aqaba Drive</b><small>Car rental</small></span>
+    </a>
+    <nav class="links">
+      <a href="#fleet">Fleet</a>
+      <a href="#prices">Prices</a>
+      <a href="#how">How it works</a>
+      <a href="#book">Book</a>
+      <a href="#visit">Find us</a>
+    </nav>
+    <a class="btn btn-accent" href="https://wa.me/962790000000?text=Hello%20Aqaba%20Drive%2C%20I%27d%20like%20to%20rent%20a%20car" target="_blank" rel="noopener">WhatsApp <span>us</span></a>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap grid">
+    <div>
+      <div class="kick"><span class="bar"></span>Car rental &middot; Aqaba, Jordan</div>
+      <h1>Land in Aqaba. Drive away in <em>ten minutes</em>.</h1>
+      <p class="lead">Five well-kept cars, clear daily prices in dinars, and a key handover at the airport or at your hotel. No queue, no hidden fee, no office visit.</p>
+      <div class="chips">
+        <span class="chip"><svg viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg>Full insurance included</span>
+        <span class="chip"><svg viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg>Free delivery in Aqaba</span>
+        <span class="chip"><svg viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg>Unlimited km from 3 days</span>
+      </div>
+      <div class="cta">
+        <a class="btn btn-accent" href="#book">Check availability</a>
+        <a class="btn btn-ghost" href="#fleet">See the cars</a>
+      </div>
+    </div>
+    <div class="shot reveal">
+      <img src="img/hero.jpg" alt="A white rental car parked by the Red Sea in Aqaba" width="1800" height="1100">
+      <div class="price-badge"><span>From</span><b>25 JOD <small>/ day</small></b></div>
+    </div>
+  </div>
+
+  <div class="wrap">
+    <div class="bookbar reveal">
+      <form id="quick" onsubmit="return quickBook(event)">
+        <div class="field"><label for="q-pick">Pick-up date</label><input id="q-pick" type="date" required></div>
+        <div class="field"><label for="q-ret">Return date</label><input id="q-ret" type="date" required></div>
+        <div class="field"><label for="q-car">Car</label>
+          <select id="q-car">
+            <option>Any car, best price</option>
+            <option>Kia Picanto (economy)</option>
+            <option>Toyota Corolla (sedan)</option>
+            <option>Hyundai Tucson (SUV)</option>
+            <option>Kia Carnival (7 seats)</option>
+            <option>Toyota Hilux 4x4 (pickup)</option>
+          </select>
+        </div>
+        <button class="btn btn-solid" type="submit">Check on WhatsApp</button>
+      </form>
+    </div>
+  </div>
+
+  <div class="facts">
+    <div class="wrap">
+      <div class="fact"><b>5 cars</b><span>Economy to 7 seats</span></div>
+      <div class="fact"><b>10 minutes</b><span>Airport key handover</span></div>
+      <div class="fact"><b>100 JOD</b><span>Deposit, returned in full</span></div>
+      <div class="fact"><b>Arabic &amp; English</b><span>We answer both</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="fleet">
+  <div class="wrap">
+    <div class="head">
+      <div>
+        <div class="eyebrow">The fleet</div>
+        <h2>Cars that suit <em>the road you came for</em></h2>
+      </div>
+      <p>Every car is automatic unless marked, has air conditioning, and comes with a full tank. Prices are per day and include insurance and tax.</p>
+    </div>
+    <div class="fleet">
+      <article class="car reveal">
+        <div class="photo"><img src="img/car-picanto.jpg" alt="Economy hatchback for rent in Aqaba" width="900" height="620" loading="lazy"></div>
+        <div class="body">
+          <div><h3>Kia Picanto</h3><div class="cls">Economy &middot; city car</div></div>
+          <div class="specs"><span>4 seats</span><span>Automatic</span><span>2 bags</span><span>A/C</span></div>
+          <div class="price"><b>25 JOD <small>/ day</small></b><em>150 JOD / week</em></div>
+          <a class="btn btn-ghost" href="https://wa.me/962790000000?text=Hello%20Aqaba%20Drive%2C%20is%20the%20Kia%20Picanto%20free%20on%20these%20dates%3F" target="_blank" rel="noopener">Book the Picanto</a>
+        </div>
+      </article>
+      <article class="car reveal">
+        <div class="photo"><img src="img/car-corolla.jpg" alt="White sedan rental car in Aqaba" width="900" height="620" loading="lazy"></div>
+        <div class="body">
+          <div><h3>Toyota Corolla</h3><div class="cls">Sedan &middot; most booked</div></div>
+          <div class="specs"><span>5 seats</span><span>Automatic</span><span>3 bags</span><span>A/C</span></div>
+          <div class="price"><b>35 JOD <small>/ day</small></b><em>210 JOD / week</em></div>
+          <a class="btn btn-ghost" href="https://wa.me/962790000000?text=Hello%20Aqaba%20Drive%2C%20is%20the%20Toyota%20Corolla%20free%20on%20these%20dates%3F" target="_blank" rel="noopener">Book the Corolla</a>
+        </div>
+      </article>
+      <article class="car reveal">
+        <div class="photo"><img src="img/car-tucson.jpg" alt="SUV rental car in Aqaba" width="900" height="620" loading="lazy"></div>
+        <div class="body">
+          <div><h3>Hyundai Tucson</h3><div class="cls">SUV &middot; Wadi Rum ready</div></div>
+          <div class="specs"><span>5 seats</span><span>Automatic</span><span>4 bags</span><span>A/C</span></div>
+          <div class="price"><b>55 JOD <small>/ day</small></b><em>330 JOD / week</em></div>
+          <a class="btn btn-ghost" href="https://wa.me/962790000000?text=Hello%20Aqaba%20Drive%2C%20is%20the%20Hyundai%20Tucson%20free%20on%20these%20dates%3F" target="_blank" rel="noopener">Book the Tucson</a>
+        </div>
+      </article>
+      <article class="car reveal">
+        <div class="photo"><img src="img/car-carnival.jpg" alt="Seven seat minivan for rent in Aqaba" width="900" height="620" loading="lazy"></div>
+        <div class="body">
+          <div><h3>Kia Carnival</h3><div class="cls">Minivan &middot; 7 seats</div></div>
+          <div class="specs"><span>7 seats</span><span>Automatic</span><span>5 bags</span><span>A/C</span></div>
+          <div class="price"><b>70 JOD <small>/ day</small></b><em>420 JOD / week</em></div>
+          <a class="btn btn-ghost" href="https://wa.me/962790000000?text=Hello%20Aqaba%20Drive%2C%20is%20the%20Kia%20Carnival%20free%20on%20these%20dates%3F" target="_blank" rel="noopener">Book the Carnival</a>
+        </div>
+      </article>
+      <article class="car reveal">
+        <div class="photo"><img src="img/car-hilux.jpg" alt="Pickup truck for rent for desert trips" width="900" height="620" loading="lazy"></div>
+        <div class="body">
+          <div><h3>Toyota Hilux 4x4</h3><div class="cls">Pickup &middot; manual</div></div>
+          <div class="specs"><span>5 seats</span><span>Manual</span><span>4x4</span><span>A/C</span></div>
+          <div class="price"><b>65 JOD <small>/ day</small></b><em>390 JOD / week</em></div>
+          <a class="btn btn-ghost" href="https://wa.me/962790000000?text=Hello%20Aqaba%20Drive%2C%20is%20the%20Hilux%204x4%20free%20on%20these%20dates%3F" target="_blank" rel="noopener">Book the Hilux</a>
+        </div>
+      </article>
+      <article class="car reveal" style="background:var(--ink);border-color:var(--ink);color:#dbe3ea">
+        <div class="body" style="gap:14px;padding:28px">
+          <div><h3 style="color:#fff">Not sure which one?</h3><div class="cls" style="color:#8ea0ae">Tell us the trip</div></div>
+          <p style="font-size:14px;line-height:1.7;color:#bcc9d4">Two people in the city for three days, or four people going to Wadi Rum and Petra? Send the dates and we will suggest the car and the price in one message.</p>
+          <ul style="list-style:none;display:flex;flex-direction:column;gap:9px;font-size:13.5px;color:#a9b8c4">
+            <li style="display:flex;justify-content:space-between;border-bottom:1px solid rgba(255,255,255,.09);padding-bottom:8px"><span>Aqaba to Wadi Rum</span><b style="color:#fff;font-weight:500">1h 10m</b></li>
+            <li style="display:flex;justify-content:space-between;border-bottom:1px solid rgba(255,255,255,.09);padding-bottom:8px"><span>Aqaba to Petra</span><b style="color:#fff;font-weight:500">1h 50m</b></li>
+            <li style="display:flex;justify-content:space-between"><span>Aqaba to the Dead Sea</span><b style="color:#fff;font-weight:500">3h 20m</b></li>
+          </ul>
+          <a class="btn btn-accent" style="margin-top:auto" href="https://wa.me/962790000000?text=Hello%20Aqaba%20Drive%2C%20we%20are%20coming%20to%20Aqaba%20and%20need%20a%20car%20for%3A" target="_blank" rel="noopener">Ask on WhatsApp</a>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="prices" style="padding-top:0">
+  <div class="wrap split">
+    <div>
+      <div class="eyebrow">Prices</div>
+      <h2>What is in the price, and <em>what is not</em></h2>
+      <p style="margin-top:16px;color:var(--soft);font-size:14.5px;max-width:46ch">We write the whole price on this page so nobody argues at the counter. If something is not listed here, you do not pay for it.</p>
+      <div class="incl">
+        <div>Full insurance with 250 JOD excess</div>
+        <div>Airport or hotel delivery</div>
+        <div>Unlimited kilometres from 3 days</div>
+        <div>Second driver, free</div>
+        <div>Child seat on request</div>
+        <div>24/7 phone help in Arabic or English</div>
+        <div class="no">Fuel: full to full</div>
+        <div class="no">Traffic fines and tolls</div>
+      </div>
+    </div>
+    <aside class="note reveal">
+      <h3>Before you book</h3>
+      <ul>
+        <li><span class="tick">&#9679;</span><span><b>Driver age 21+</b>, licence held at least one year. Under 25 pays 5 JOD a day extra.</span></li>
+        <li><span class="tick">&#9679;</span><span><b>Deposit 100 JOD</b> by cash or card, returned when the car comes back with a full tank.</span></li>
+        <li><span class="tick">&#9679;</span><span><b>Free cancellation</b> up to 24 hours before pick-up. No card needed to reserve.</span></li>
+        <li><span class="tick">&#9679;</span><span><b>Border trips</b> to Saudi Arabia or Israel need a passport copy and 48 hours notice.</span></li>
+      </ul>
+    </aside>
+  </div>
+</section>
+
+<section id="how" style="padding-top:0">
+  <div class="wrap">
+    <div class="head">
+      <div><div class="eyebrow">How it works</div><h2>Three messages, <em>one key</em></h2></div>
+      <p>You do not need an account, a form or a credit card to ask us a question.</p>
+    </div>
+    <div class="steps">
+      <div class="step reveal"><div class="num">STEP 01</div><h3>Send the dates</h3><p>Message us on WhatsApp with your pick-up date, return date and where you are staying. We reply with the car and the exact price.</p></div>
+      <div class="step reveal"><div class="num">STEP 02</div><h3>Send your licence</h3><p>A photo of your licence and passport is enough. We hold the car for you, free of charge, until the day you arrive.</p></div>
+      <div class="step reveal"><div class="num">STEP 03</div><h3>Get the key</h3><p>We meet you at the airport arrivals door or at your hotel with the car, the papers and a full tank. Five minutes and you are driving.</p></div>
+    </div>
+  </div>
+</section>
+
+<section style="padding-top:0">
+  <div class="wrap">
+    <div class="head"><div><div class="eyebrow">On the road</div><h2>Aqaba, Wadi Rum, <em>and back</em></h2></div>
+      <p>Our cars go everywhere a normal road goes. Ask us about the desert tracks before you take one.</p></div>
+    <div class="gal">
+      <img src="img/g1.jpg" alt="Desert road between the mountains near Aqaba" width="900" height="700" loading="lazy">
+      <img src="img/g2.jpg" alt="Clean interior of a rental car" width="900" height="700" loading="lazy">
+      <img src="img/g3.jpg" alt="Highway leading into Aqaba" width="900" height="700" loading="lazy">
+      <img src="img/g4.jpg" alt="Pickup truck ready for a desert trip" width="900" height="700" loading="lazy">
+    </div>
+  </div>
+</section>
+
+<section style="padding-top:0">
+  <div class="wrap">
+    <div class="head"><div><div class="eyebrow">Drivers</div><h2>What people <em>say</em></h2></div></div>
+    <div class="rev-grid">
+      <div class="rev reveal"><div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div><p>&ldquo;They were waiting at arrivals with the car and the papers ready. We were driving to the hotel eight minutes after landing.&rdquo;</p><span>Anja &middot; Austria</span></div>
+      <div class="rev reveal"><div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div><p>&ldquo;Cheapest price we found in Aqaba and the car was cleaner than the one we rented in Amman. No surprise fees at the end.&rdquo;</p><span>Tomas &middot; Czechia</span></div>
+      <div class="rev reveal"><div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div><p>&ldquo;We took the Tucson to Wadi Rum for two days. They sent a pin with the road and told us where to fill up.&rdquo;</p><span>Layla &middot; Dubai</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="book" style="padding-top:0">
+  <div class="wrap">
+    <div class="head">
+      <div><div class="eyebrow">Booking</div><h2>Tell us the dates, <em>we hold the car</em></h2></div>
+      <p>Fill this in and it opens WhatsApp with your request already written. We answer within 15 minutes during opening hours.</p>
+    </div>
+    <div class="book-form reveal">
+      <form id="bookForm" onsubmit="return sendBooking(event)">
+        <div class="row">
+          <div class="field"><label for="b-name">Your name</label><input id="b-name" type="text" placeholder="Full name" required></div>
+          <div class="field"><label for="b-phone">Phone or WhatsApp</label><input id="b-phone" type="tel" placeholder="+962 ..." required></div>
+          <div class="field"><label for="b-pick">Pick-up date</label><input id="b-pick" type="date" required></div>
+          <div class="field"><label for="b-pick-time">Pick-up time</label><input id="b-pick-time" type="time" value="10:00" required></div>
+          <div class="field"><label for="b-ret">Return date</label><input id="b-ret" type="date" required></div>
+          <div class="field"><label for="b-ret-time">Return time</label><input id="b-ret-time" type="time" value="10:00" required></div>
+          <div class="field"><label for="b-car">Car</label>
+            <select id="b-car">
+              <option>Any car, best price</option>
+              <option>Kia Picanto, 25 JOD/day</option>
+              <option>Toyota Corolla, 35 JOD/day</option>
+              <option>Hyundai Tucson, 55 JOD/day</option>
+              <option>Kia Carnival, 70 JOD/day</option>
+              <option>Toyota Hilux 4x4, 65 JOD/day</option>
+            </select>
+          </div>
+          <div class="field"><label for="b-where">Pick-up place</label>
+            <select id="b-where">
+              <option>King Hussein International Airport</option>
+              <option>Aqaba South Port (ferry)</option>
+              <option>My hotel in Aqaba</option>
+              <option>Al-Nahda St office</option>
+            </select>
+          </div>
+          <div class="field full"><label for="b-note">Anything else? (flight number, hotel, child seat)</label><textarea id="b-note" placeholder="Optional"></textarea></div>
+        </div>
+        <button class="btn btn-accent" type="submit">Send request on WhatsApp</button>
+        <div class="hint">No payment now. We confirm the car and the price before anything is booked.</div>
+        <div class="done" id="done">WhatsApp is opening with your request. If nothing happens, message us on +962 79 000 0000.</div>
+      </form>
+    </div>
+  </div>
+</section>
+
+<section id="visit" class="visit" style="padding-top:0">
+  <div class="wrap grid">
+    <div>
+      <div class="eyebrow">Find us</div>
+      <h2>Al-Nahda Street, <em>five minutes from the port</em></h2>
+      <ul class="hours">
+        <li><b>Saturday &ndash; Thursday</b><span>08:00 &ndash; 20:00</span></li>
+        <li><b>Friday</b><span>09:00 &ndash; 18:00</span></li>
+        <li class="hl"><b>Airport desk</b><span>24 hours, by booking</span></li>
+        <li><b>Phone and WhatsApp</b><span>24 hours</span></li>
+      </ul>
+      <h3 style="font-family:Sora,sans-serif;font-size:16px;margin:26px 0 4px">Delivery, one way</h3>
+      <ul class="zone">
+        <li>Aqaba city, hotel or airport <span>Free</span></li>
+        <li>Aqaba South Port (ferry) <span>Free</span></li>
+        <li>Wadi Rum visitor centre <span>25 JOD</span></li>
+        <li>Petra (Wadi Musa) <span>40 JOD</span></li>
+      </ul>
+    </div>
+    <div class="contact-card reveal">
+      <p><b>Address</b>Al-Nahda Street, near the Arab Bank<br>Aqaba 77110, Jordan</p>
+      <p><b>Phone and WhatsApp</b>+962 79 000 0000</p>
+      <p><b>Email</b>hello@aqabadrive.jo</p>
+      <p style="margin-bottom:22px"><b>Parking</b>Free parking in front of the office</p>
+      <div style="display:flex;gap:12px;flex-wrap:wrap">
+        <a class="btn btn-accent" href="https://wa.me/962790000000?text=Hello%20Aqaba%20Drive%2C%20I%27d%20like%20to%20rent%20a%20car" target="_blank" rel="noopener">WhatsApp us</a>
+        <a class="btn btn-ghost" href="https://maps.google.com/?q=Al-Nahda+Street+Aqaba+Jordan" target="_blank" rel="noopener">Open in Maps</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="brand">
+      <span class="mark">AD</span>
+      <span><b>Aqaba Drive</b><small>Car rental &middot; Aqaba</small></span>
+    </div>
+    <span>&copy; 2026 Aqaba Drive &middot; Aqaba, Jordan</span>
+    <span>Demo website designed by Jason Sami &middot; placeholder number</span>
+  </div>
+</footer>
+
+<div class="mobile-cta">
+  <a class="btn btn-accent" href="https://wa.me/962790000000?text=Hello%20Aqaba%20Drive%2C%20I%27d%20like%20to%20rent%20a%20car" target="_blank" rel="noopener">WhatsApp us</a>
+  <a class="btn btn-ghost" href="tel:+962790000000">Call</a>
+</div>
+
+<script>
+const WA="962790000000";
+function fmt(d){ if(!d) return ""; const p=d.split("-"); return p[2]+"/"+p[1]+"/"+p[0]; }
+function days(a,b){ const A=new Date(a),B=new Date(b); const n=Math.round((B-A)/86400000); return n>0?n:0; }
+
+function quickBook(e){
+  e.preventDefault();
+  const p=document.getElementById("q-pick").value, r=document.getElementById("q-ret").value;
+  const car=document.getElementById("q-car").value;
+  if(days(p,r)===0){ alert("Please choose a return date after the pick-up date."); return false; }
+  const t="Hello Aqaba Drive, I would like to check availability.\n\nCar: "+car+"\nPick-up: "+fmt(p)+"\nReturn: "+fmt(r)+"\nDays: "+days(p,r)+"\n\nIs it free and what is the total price?";
+  window.open("https://wa.me/"+WA+"?text="+encodeURIComponent(t),"_blank");
+  return false;
+}
+
+function sendBooking(e){
+  e.preventDefault();
+  const v=id=>document.getElementById(id).value.trim();
+  const p=v("b-pick"), r=v("b-ret");
+  if(days(p,r)===0){ alert("Please choose a return date after the pick-up date."); return false; }
+  const t="Hello Aqaba Drive, I would like to book a car.\n\n"+
+    "Name: "+v("b-name")+"\n"+
+    "Phone: "+v("b-phone")+"\n"+
+    "Car: "+v("b-car")+"\n"+
+    "Pick-up: "+fmt(p)+" at "+v("b-pick-time")+"\n"+
+    "Return: "+fmt(r)+" at "+v("b-ret-time")+"\n"+
+    "Days: "+days(p,r)+"\n"+
+    "Place: "+v("b-where")+"\n"+
+    (v("b-note")?("Note: "+v("b-note")+"\n"):"")+
+    "\nPlease confirm the car and the total price.";
+  document.getElementById("done").style.display="block";
+  window.open("https://wa.me/"+WA+"?text="+encodeURIComponent(t),"_blank");
+  return false;
+}
+
+if(!("IntersectionObserver" in window)){document.querySelectorAll(".reveal").forEach(e=>e.classList.add("in"));}
+const io=new IntersectionObserver((es)=>{es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target)}})},{threshold:.12});
+document.querySelectorAll(".reveal").forEach((el,i)=>{el.style.transitionDelay=(i%4*60)+"ms";io.observe(el)});
+
+// sensible date defaults
+const today=new Date(); const iso=d=>d.toISOString().slice(0,10);
+const p1=new Date(today.getTime()+86400000), r1=new Date(today.getTime()+4*86400000);
+["q-pick","b-pick"].forEach(id=>{const el=document.getElementById(id); el.value=iso(p1); el.min=iso(today);});
+["q-ret","b-ret"].forEach(id=>{const el=document.getElementById(id); el.value=iso(r1); el.min=iso(p1);});
+</script>
+</body>
+</html>
+<script async src="/.netlify/scripts/hud?variant=public" data-nf-variant="public" data-netlify-site-id="b1973f6e-4b9b-44f6-a96e-5fa65bbf44e9" data-app-host="app.netlify.com" data-account-tier="free"></script>
